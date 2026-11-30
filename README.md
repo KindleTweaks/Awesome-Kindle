@@ -55,6 +55,7 @@
 
 - [KWordle](https://github.com/crizmo/KWordle) - Kindle Wordle, text-based puzzle
 - [IllusionChess](https://github.com/penguins184/IllusionChess) - Fast chess
+- [IllusionPresident](https://github.com/qron/IllusionPresident) - President (Scum) card game, pass and play with bots, built on Illusion
 - [Gnome Chess & Minesweeper](https://github.com/crazy-electron/GnomeGames4Kindle) - Slower, chess with more sophisticated AI, classic minesweeper puzzle
 - [Gambatte-K2](https://github.com/crazy-electron/gambatte-k2) - Ultra-fast & optimised gameboy emulator with bluetooth audio and multiple rendering modes
 - [Crossword](https://github.com/roygbyte/crossword.koplugin) - Kindle crossword, text-based puzzle
