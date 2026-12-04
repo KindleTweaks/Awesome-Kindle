@@ -26,6 +26,7 @@
 - [KindleModding Discord](https://discord.kindlemodding.org)
 - [KindleModShelf](https://kindlemodshelf.me/)
 - [Penguins' Mesquite Wiki](https://github.com/penguins184/Penguins-Kindle-Wiki)
+- [cobuild.sh Kindle mods](https://cobuild.sh/devices/kindle)
 
 **KindleTweaks is NOT affiliated with KindleModding!**
 
