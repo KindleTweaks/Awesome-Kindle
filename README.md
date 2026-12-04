@@ -79,6 +79,7 @@
 ### Miscellaneous
 
 - [KPM](https://github.com/Gingrspacecadet/KPM) - A Kindle Package Manager. Download tweaks directly on-device!
+- [Jailbroken Kindle HUD](https://github.com/subzt/jailbroken-kindle-hud) - Scriptlet that turns the Kindle into a desk HUD: weather, now playing with touch controls, and live PC stats from a Windows laptop
 
 ## Related Lists
 
