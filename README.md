@@ -74,6 +74,7 @@
 ### Audio
 - [KinAMP](https://github.com/kbarni/KinAMP) - Listen to music via bluetooth
 - [LARK (Libre Audiobook Player for Kindle)](https://github.com/kbarni/LARKPlayer) - Listen to audiobooks with covers and more via bluetooth
+- [Aloud](https://github.com/nour-am/aloud) - Audiobook player for M4B and MP3 with chapters, speed control and a sleep timer; keeps playing over bluetooth while you read
 - [SOX Media Player](https://www.mobileread.com/forums/showthread.php?t=368945) - Play bluetooth audio & internet radio
 
 ### Miscellaneous
