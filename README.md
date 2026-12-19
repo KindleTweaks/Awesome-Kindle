@@ -50,6 +50,7 @@
 - [RAnki](https://github.com/crazy-electron/ranki) - Anki reviewer for Kindle. 📖 Uses the real Anki backend. Sync, review, bury cards.
 - [KPomo](https://github.com/crizmo/KPomo) - Pomodoro timer for Kindles
 - [Kreate](https://github.com/Foskya/Kreate) - Unique drawing software for the Kindle
+- [Read it Better] (https://readitbetter.app) - Send any web article to your kindle, clean ad ad-free.
 
 ### Games
 
